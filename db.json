@@ -1,0 +1,15 @@
+{
+  "doctors": [
+    { "id": 1, "name": "Dr. Priya Nair", "specialization": "Cardiologist", "contact": "9876543210" },
+    { "id": 2, "name": "Dr. Arun Kumar", "specialization": "Dermatologist", "contact": "9988776655" }
+  ],
+  "patients": [
+    { "id": 101, "name": "Rahul Sharma", "age": 32, "gender": "Male", "disease": "Fever", "doctorId": 1 },
+    { "id": 102, "name": "Sneha Iyer", "age": 28, "gender": "Female", "disease": "Allergy", "doctorId": 2 },
+    { "id": 103, "name": "Asha R", "age": 40, "gender": "Female", "disease": "Diabetes", "doctorId": 1 },
+    { "id": 104, "name": "Vikram K", "age": 50, "gender": "Male", "disease": "Hypertension", "doctorId": 1 }
+  ],
+  "appointments": [
+    { "id": 501, "patientId": 101, "doctorId": 1, "date": "2025-11-05", "status": "Scheduled" }
+  ]
+}
